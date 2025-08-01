@@ -1,0 +1,34 @@
+{
+  "name": "my-compiler",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "eject": "react-scripts eject",
+    "start:client": "npm start --prefix client",
+    "start:server": "npm run dev --prefix server",
+    "dev": "concurrently -n \"client,server\" -c \"bgBlue,bgYellow\" \"npm run start:client\" \"npm run start:server\""
+  },
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/amanyadav01234/real-time-compiler.git"
+  },
+  "keywords": [],
+  "author": "Aman Yadav",
+  "license": "ISC",
+  "bugs": {
+  "url": "https://github.com/amanyadav01234/real-time-compiler/issues"
+  },
+  "homepage": "https://github.com/amanyadav01234/real-time-compiler#readme",
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "cookie-parser": "^1.4.7",
+    "monaco-editor": "^0.52.2",
+    "react-draggable": "^4.4.6",
+    "react-resizable": "^3.0.5",
+    "react-spinners": "^0.15.0",
+    "sweetalert2": "^11.17.2"
+  }
+}
